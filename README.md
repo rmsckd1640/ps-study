@@ -4,7 +4,7 @@
 
 ---
 
-## PS Template
+## PS template
 
 ```
 ## 문제 요약
