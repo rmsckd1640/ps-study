@@ -38,4 +38,4 @@
 
 ## 🔗 Reference
 
-- [Velog | Algorithm Study](https://velog.io/@rmsckd1640/series/Problem-Solving)
+- [Blog | Algorithm Study](https://rmsckd1640.github.io/series/algorithm/)
